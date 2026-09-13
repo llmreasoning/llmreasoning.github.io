@@ -247,6 +247,14 @@ p { margin: 0 0 1em; }
   text-decoration: none;
   transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
 }
+a.venue-badge,
+a.venue-badge:hover,
+a.venue-badge:focus,
+a.venue-badge:active,
+a.venue-badge:visited {
+  text-decoration: none;
+  cursor: pointer;
+}
 a.venue-badge:hover,
 a.venue-badge:focus-visible {
   background: color-mix(in srgb, var(--alt-accent) 18%, transparent);
