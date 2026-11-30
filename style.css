@@ -279,6 +279,13 @@ a.venue-badge:focus-visible {
 :root:not([data-theme="light"]) .venue-badge--green {
   --alt-accent: #8fd6ae;
 }
+.venue-badge--purple {
+  --alt-accent: #6b3f8f;
+}
+:root[data-theme="dark"] .venue-badge--purple,
+:root:not([data-theme="light"]) .venue-badge--purple {
+  --alt-accent: #d1b0ee;
+}
 .venue-badge--muted {
   background: var(--bg-soft);
   color: var(--ink-muted);
@@ -400,6 +407,17 @@ a.venue-badge:focus-visible {
   margin: 0 0 16px;
   border: 2px solid var(--border);
   background: var(--bg-soft);
+}
+/* Placeholder avatar for people without a headshot yet */
+.speaker-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-soft);
 }
 .speaker h3 {
   font-family: var(--font-sans);
